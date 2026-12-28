@@ -1,0 +1,15 @@
+# Keep local source workbooks and production task-level data off GitHub.
+*.xlsx
+*.xls
+*.twb
+*.twbx
+*.hyper
+/raw-data/
+/private-data/
+/inputs/
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
